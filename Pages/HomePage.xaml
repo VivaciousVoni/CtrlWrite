@@ -1,0 +1,28 @@
+﻿<Page x:Class="CtrlWrite.Pages.HomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Home" Background="Transparent">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Welcome to CtrlWrite"
+                   FontSize="30" FontWeight="SemiBold"
+                   Foreground="#FFFAFA" Margin="0,10,0,25"/>
+
+        <Border Grid.Row="1" Background="#30303D" CornerRadius="12" Padding="25">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="Your writing journey starts here."
+                           FontSize="22" Foreground="#EEEEFF"
+                           HorizontalAlignment="Center"/>
+                <TextBlock Text="Create a project to begin organizing your novel."
+                           FontSize="14" Foreground="#F6F1F4"
+                           Margin="0,12,0,25" HorizontalAlignment="Center"/>
+                <Button Content="Create New Project" Width="200" Height="42"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

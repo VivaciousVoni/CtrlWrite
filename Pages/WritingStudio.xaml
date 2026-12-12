@@ -1,0 +1,22 @@
+﻿<Page x:Class="CtrlWrite.Pages.WritingStudio"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Writing Studio" Background="Transparent">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Writing Studio" FontSize="30" FontWeight="SemiBold"
+                   Foreground="#FFFAFA" Margin="0,10,0,25"/>
+
+        <RichTextBox x:Name="Editor" Grid.Row="1"
+                     Background="#30303D" Foreground="#EEEEFF"
+                     BorderThickness="0" Padding="25"
+                     FontFamily="Georgia" FontSize="18"
+                     VerticalScrollBarVisibility="Auto"
+                     PreviewKeyDown="Editor_PreviewKeyDown"/>
+    </Grid>
+</Page>
